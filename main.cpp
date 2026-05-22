@@ -96,7 +96,7 @@ int main(){
                 break;
 
             case 6:
-                cout<< "Goodbye\n";
+                cout<< "Good \n";
                 cout<< "\n";
                 break;
 
