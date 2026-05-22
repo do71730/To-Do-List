@@ -17,7 +17,7 @@ Allows users to create a mutable simple to do list of.
 - switch statements
 
 ## Libraries
-`#include <iostream>` &rarr; I/O
-`#include <vector>` &rarr; Vectors
-`#include <string>` &rarr; Strings
-`#include <algorithm>` &rarr; sorting algo
+- `#include <iostream>` &rarr; I/O
+- `#include <vector>` &rarr; Vectors
+- `#include <string>` &rarr; Strings
+- `#include <algorithm>` &rarr; sorting algo
