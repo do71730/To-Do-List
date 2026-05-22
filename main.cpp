@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 #include <string>
-#include <ranges>
+#include <algorithm>
 
 using namespace std;
 
@@ -18,14 +18,13 @@ class list{
             todo.push_back(task);
         }
         void delete_task(string task){
-            for (string t: todo){
-                if (t==task){
-                    todo.erase(remove(todo.begin(), todo.end(), t), todo.end());
-                }
+            auto it = remove(todo.begin(), todo.end(), task);
+            if (it != todo.end()){
+                todo.erase(it, todo.end());
             }
         }
         void sort_tasks(){
-            ranges::sort(todo);
+            sort(todo.begin(), todo.end());
         }
         void check_task(string task){
             for (string t: todo){
@@ -36,7 +35,7 @@ class list{
             }
             cout<<"Task Not found in todo list"<<endl;
         }
-}
+};
 
 int main(){
 
